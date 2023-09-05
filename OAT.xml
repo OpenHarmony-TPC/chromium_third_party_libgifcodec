@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <oatconfig>
+        <policylist>
+            <policy name="projectPolicy" desc="">
+                <policyitem type="compatibility" name="MPL-1.1" path="LICENSE.md" desc="" />
+                <policyitem type="compatibility" name="MPL-1.1" path="SkGifImageReader.cpp" desc="" />
+                <policyitem type="compatibility" name="MPL-1.1" path="SkGifImageReader.h" desc="" />
+                <policyitem type="compatibility" name="libgif codec for Skia" path=".*" desc="" />
+                <policyitem type="compatibility" name="Apple Computer" path=".*" desc="" />
+                <policyitem type="compatibility" name="gif images" path=".*" desc="" />
+                <policyitem type="compatibility" name="BEGIN LICENSE BLOCK" path=".*" desc="" />
+                <policyitem type="compatibility" name="Google LLC" path=".*" desc="" />
+                <policyitem type="compatibility" name="source code" path=".*" desc="" />
+                <policyitem type="compatibility" name="Copyright 2019 Google LLC" path=".*" desc="" />
+            </policy>
+        </policylist>
+        <filefilterlist>
+            <filefilter name="defaultPolicyFilter"
+                desc="Filters for compatibility,license header policies">
+                <filteritem type="filepath" name="third_party/llvm-10.0/llvm/include/llvm/Support/LICENSE.TXT"
+                    desc="" />
+                <filteritem type="filepath" name="third_party/SPIRV-Tools/BUILD.bazel"
+                    desc="" />
+                <filteritem type="filepath" name="third_party/llvm-subzero/LICENSE.TXT"
+                    desc="" />
+                <filteritem type="filepath" name="third_party/subzero/LICENSE.TXT"
+                    desc="" />
+                <filteritem type="filepath" name="third_party/subzero/bloat/README.chromium"
+                    desc="" />
+                <filteritem type="filepath" name="third_party/llvm-10.0/Android.bp"
+                    desc="" />
+                <filteritem type="filepath" name="third_party/SPIRV-Headers/BUILD.bazel"
+                    desc="" />
+                <filteritem type="filepath" name="E:/code/chromium_third_party_libgifcodec/SkGifCodec.h"
+                    desc="" />
+                <filteritem type="filepath" name="README.OpenSource"
+                    desc="" />
+            </filefilter>
+            <filefilter name="defaultFilter">
+                <filteritem type="filepath" name="README.OpenSource"
+                    desc="" />
+            </filefilter> 
+        </filefilterlist>
+        <licensematcherlist>
+            <licensematcher name="Khronos Group License" desc="">
+                <licensetext name="
+                * Copyright (c) 2013 The Khronos Group Inc.
+            " desc="" />
+            </licensematcher>
+            <licensematcher name="libgif codec for Skia" desc="">
+                <licensetext name="
+                Name: libgif codec for Skia
+                Short Name: libgifcodec
+                URL: https://skia.googlesource.com/libgifcodec/
+                Version: unknown
+                License: MPL-1.1/GPL-2.0/LGPL-2.1 + BSD-3-Clause + BSD-2-Clause
+                License File: LICENSE.md
+                Security Critical: yes
+                Description: See file README.md
+                Local Modifications: None
+            " desc="" />
+            </licensematcher>
+            <licensematcher name="Apple Computer" desc="">
+                <licensetext name="
+                 * Copyright (C) 2006 Apple Computer, Inc.  All rights reserved.
+                 *
+                 * Redistribution and use in source and binary forms, with or without
+                 * modification, are permitted provided that the following conditions
+                * are met:
+                * 1. Redistributions of source code must retain the above copyright
+                *    notice, this list of conditions and the following disclaimer.
+                * 2. Redistributions in binary form must reproduce the above copyright
+                *    notice, this list of conditions and the following disclaimer in the
+                *    documentation and/or other materials provided with the distribution.
+                *
+                * THIS SOFTWARE IS PROVIDED BY APPLE COMPUTER, INC. ``AS IS'' AND ANY
+                * EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+                * IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+                * PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL APPLE COMPUTER, INC. OR
+                * CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+                * EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+                * PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+                 * PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY
+                * OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+                * (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+                * OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+            " desc="" />
+            </licensematcher>
+            <licensematcher name="gif images" desc="">
+                <licensetext name="
+                * This class implements the decoding for gif images
+                *
+                */
+                class SkLibGifCodec : public SkCodec {
+                public:
+                static bool IsGif(const void*, size_t);
+                /*
+                * Assumes IsGif was called and returned true
+                 * Reads enough of the stream to determine the image format
+                 */
+                static std::unique_ptr&lt;SkCodec> MakeFromStream(std::unique_ptr&lt;SkStream>, Result*);
+                // Callback for SkGifImageReader when a row is available.
+                void haveDecodedRow(int frameIndex, const unsigned char* rowBegin,
+                        int rowNumber, int repeatCount, bool writeTransparentPixels);
+                 /*
+                 * Creates an instance of the decoder
+                * Called only by NewFromStream
+                * Takes ownership of the SkGifImageReader
+                */
+                SkLibGifCodec(SkEncodedInfo&amp;&amp;, SkGifImageReader*);
+            " desc="" />
+            </licensematcher>
+            <licensematcher name="BEGIN LICENSE BLOCK" desc="">
+                <licensetext name="
+                /* -*- Mode: C; tab-width: 4; indent-tabs-mode: nil; c-basic-offset: 2 -*- */
+                /* ***** BEGIN LICENSE BLOCK *****
+                * Version: MPL 1.1/GPL 2.0/LGPL 2.1
+                *
+                * The contents of this file are subject to the Mozilla Public License Version
+                * 1.1 (the &quot;License&quot;); you may not use this file except in compliance with
+                * the License. You may obtain a copy of the License at
+                * http://www.mozilla.org/MPL/
+                *
+                * Software distributed under the License is distributed on an &quot;AS IS&quot; basis,
+                * WITHOUT WARRANTY OF ANY KIND, either express or implied. See the License
+                 * for the specific language governing rights and limitations under the
+                * License.
+                *
+                * The Original Code is Mozilla Communicator client code.
+                *
+                * The Initial Developer of the Original Code is
+                * Netscape Communications Corporation.
+                * Portions created by the Initial Developer are Copyright (C) 1998
+                * the Initial Developer. All Rights Reserved.
+            " desc="" />
+            </licensematcher>
+            <licensematcher name="Google LLC" desc="">
+                <licensetext name="
+                *# Copyright 2019 Google LLC.
+                # Use of this source code is governed by the BSD-3-Clause license that can be
+                # found in the LICENSE.md file.
+                libgifcodec_sources = [
+                &quot;SkGifImageReader.cpp&quot;,
+                &quot;SkGifImageReader.h&quot;,  
+                &quot;SkLibGifCodec.cpp&quot;,
+                &quot;SkLibGifCodec.h&quot;,
+                ]
+                libgifcodec_public = [
+                &quot;SkGifCodec.h&quot;,
+                ]
+            " desc="" />
+            </licensematcher>
+            <licensematcher name="source code" desc="">
+                <licensetext name="
+              Copyright 2015 Google Inc.
+                Use of this source code is governed by the BSD-3-Clause license that can be
+                found in the LICENSE.md file.
+            " desc="" />
+            </licensematcher>
+            <licensematcher name="Copyright 2019 Google LLC" desc="">
+                <licensetext name="
+               Copyright 2019 Google LLC.
+                 Use of this source code is governed by the BSD-3-Clause license that can be
+                found in the LICENSE.md file.
+            " desc="" />
+            </licensematcher>
+        </licensematcherlist>
+    </oatconfig>
+</configuration>

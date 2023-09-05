@@ -1,0 +1,10 @@
+[
+    {
+        "Name": "chromium_third_party_libgifcodec",                   # 上游开源软件名全称
+        "License":  "GPL-2.0-with-bison-exception","GPL-3.0+","Khronos License","GPL-3.0+" ,"MPL-1.1","libgif codec for Skia","Apple Computer","gif images","BEGIN LICENSE BLOCK","Google LLC","source code","Copyright 2019 Google LLC"       # 上游开源软件中包含的许可证信息
+        "License File": "LICENSE.md",       # 许可证所在文件路径
+        "Version Number": "d06d2a6d42baf6c0c91cacc28df2542a911d05fe",
+        "Upstream URL": "https://skia.googlesource.com/libgifcodec@d06d2a6d42baf6c0c91cacc28df2542a911d05fe",   # 上游软件包发布地址
+        "Description": "第三方软件libgifcodec"           # 开源软件功能描述
+    }
+]
